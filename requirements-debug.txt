@@ -1,0 +1,4 @@
+# CalmDesk 第 1 步：Face Mesh 调试（Python 3.10 / Windows）
+opencv-python>=4.8.0,<5
+mediapipe>=0.10.9,<0.11
+numpy>=1.24.0,<2
